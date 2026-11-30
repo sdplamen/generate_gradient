@@ -156,6 +156,17 @@ button:hover {
     text-decoration: none;
     display: flex;
     justify-content: center;
+    align-items: center;
+    gap: 0.6em;
+}
+
+.logo {
+    width: 2.6em;
+    height: 2.6em;
+    flex-shrink: 0;
+    border-radius: 28%;
+    background: linear-gradient(135deg, #03667d, #1db4bd, #95d89b, #ecd06a, #ed9d45);
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.25), 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
 .header-title {
