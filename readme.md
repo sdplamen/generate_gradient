@@ -1,5 +1,5 @@
-# Gradient Generator
-Gradient Generator is a Django-based web application and REST API that allows users to create CSS linear gradients with customizable or random colors. The project features a user-friendly web interface for interactive gradient creation and a REST API for programmatic access, with OpenAPI documentation powered by drf-spectacular.
+# Palette Generator
+Palette Generator is a Django-based web application and REST API that allows users to create CSS linear gradients with customizable or random colors. The project features a user-friendly web interface for interactive gradient creation and a REST API for programmatic access, with OpenAPI documentation powered by drf-spectacular.
 
 ## Features
 ### Web Interface:
