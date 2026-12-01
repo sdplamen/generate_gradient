@@ -157,12 +157,14 @@ button:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 0.9em;
+    gap: 1.25em;
 }
 
 .logo {
-    width: 1.7em;
-    height: 1.7em;
+    /* h1 capitals are ~22px tall; the circles fill ~90% of the icon box,
+       so a 1.55em (~25px) box makes them match the capital height */
+    width: 1.55em;
+    height: 1.55em;
     flex-shrink: 0;
 }
 
