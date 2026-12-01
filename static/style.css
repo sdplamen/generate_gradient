@@ -161,10 +161,9 @@ button:hover {
 }
 
 .logo {
-    /* h1 capitals are ~22px tall; the circles fill ~90% of the icon box,
-       so a 1.55em (~25px) box makes them match the capital height */
-    width: 1.55em;
-    height: 1.55em;
+    /* 2em = 32px, the same as the h1 font size */
+    width: 2em;
+    height: 2em;
     flex-shrink: 0;
 }
 
