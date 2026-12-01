@@ -157,12 +157,13 @@ button:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 0.6em;
+    gap: 0.4em;
 }
 
 .logo {
-    width: 2.6em;
-    height: 2.6em;
+    /* h1 is 2em (32px); 1.4em (~22px) matches the height of its capital letters */
+    width: 1.4em;
+    height: 1.4em;
     flex-shrink: 0;
     border-radius: 28%;
     background: linear-gradient(135deg, #03667d, #1db4bd, #95d89b, #ecd06a, #ed9d45);
@@ -214,9 +215,24 @@ button:hover {
     color: #ffffcc;
 }
 
-.nav-header {
-    background-color: #001535;
+/* Shared ribbon for the nav-bar and footer: #001535 at 50% opacity
+   (alpha on the background only, so buttons and text stay fully opaque) */
+.nav-header,
+.site-footer {
+    background-color: rgba(0, 21, 53, 0.5);
     padding: 5px;
+}
+
+.site-footer {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    padding: 10px;
+    color: #ffffcc;
+    font-size: 0.9rem;
 }
 
 .nav-header ul {
