@@ -157,13 +157,14 @@ button:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 0.4em;
+    gap: 0.9em;
 }
 
 .logo {
-    /* h1 is 2em (32px); 1.4em (~22px) matches the height of its capital letters */
-    width: 1.4em;
-    height: 1.4em;
+    /* h1 is 2em (32px); 1.7em (~27px) lines up with its capital letters
+       (the rounded corners make the square read a bit smaller) */
+    width: 1.7em;
+    height: 1.7em;
     flex-shrink: 0;
     border-radius: 28%;
     background: linear-gradient(135deg, #03667d, #1db4bd, #95d89b, #ecd06a, #ed9d45);
