@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 10 104 104">
-  <!-- white border around the outside only: slightly bigger white circles behind -->
+  <!-- outer white border: slightly bigger white circles behind -->
   <g fill="#ffffff">
     <circle cx="43" cy="46" r="34"/>
     <circle cx="77" cy="46" r="34"/>
     <circle cx="60" cy="76" r="34"/>
   </g>
-  <!-- three solid colours, no blending and no inner lines -->
-  <circle cx="43" cy="46" r="32" fill="#1f6acd"/>
-  <circle cx="77" cy="46" r="32" fill="#ed9d45"/>
-  <circle cx="60" cy="76" r="32" fill="#ecd06a"/>
+  <!-- three solid colours with a thin white line where they overlap -->
+  <g stroke="#ffffff" stroke-width="1.5">
+    <circle cx="43" cy="46" r="32" fill="#1f6acd"/>
+    <circle cx="77" cy="46" r="32" fill="#ed9d45"/>
+    <circle cx="60" cy="76" r="32" fill="#ecd06a"/>
+  </g>
 </svg>
