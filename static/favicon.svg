@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 10 104 104">
-  <g style="isolation:isolate">
-    <circle cx="43" cy="46" r="32" fill="#1f6acd" opacity="0.9" style="mix-blend-mode:multiply"/>
-    <circle cx="77" cy="46" r="32" fill="#ed9d45" opacity="0.9" style="mix-blend-mode:multiply"/>
-    <circle cx="60" cy="76" r="32" fill="#ecd06a" opacity="0.9" style="mix-blend-mode:multiply"/>
+  <!-- white border around the outside only: slightly bigger white circles behind -->
+  <g fill="#ffffff">
+    <circle cx="43" cy="46" r="34"/>
+    <circle cx="77" cy="46" r="34"/>
+    <circle cx="60" cy="76" r="34"/>
   </g>
+  <!-- three solid colours, no blending and no inner lines -->
+  <circle cx="43" cy="46" r="32" fill="#1f6acd"/>
+  <circle cx="77" cy="46" r="32" fill="#ed9d45"/>
+  <circle cx="60" cy="76" r="32" fill="#ecd06a"/>
 </svg>
