@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 10 104 104">
+  <defs>
+    <!-- hides the orange circle's line where the yellow circle sits on top -->
+    <mask id="hide-under-yellow">
+      <rect x="0" y="0" width="120" height="120" fill="#ffffff"/>
+      <circle cx="60" cy="76" r="31.25" fill="#000000"/>
+    </mask>
+  </defs>
+  <!-- outer white border: slightly bigger white circles behind -->
+  <g fill="#ffffff">
+    <circle cx="43" cy="46" r="34"/>
+    <circle cx="77" cy="46" r="34"/>
+    <circle cx="60" cy="76" r="34"/>
+  </g>
+  <!-- colours blended where they overlap, as in header-logo -->
+  <g style="isolation:isolate">
+    <circle cx="43" cy="46" r="32" fill="#5c9cf2" opacity="0.9" style="mix-blend-mode:multiply"/>
+    <circle cx="77" cy="46" r="32" fill="#ed9d45" opacity="0.9" style="mix-blend-mode:multiply"/>
+    <circle cx="60" cy="76" r="32" fill="#ecd06a" opacity="0.9" style="mix-blend-mode:multiply"/>
+  </g>
+  <!-- thin white lines inside, in the same places as in favicon -->
+  <g fill="none" stroke="#ffffff" stroke-width="1.5">
+    <circle cx="77" cy="46" r="32" mask="url(#hide-under-yellow)"/>
+    <circle cx="60" cy="76" r="32"/>
+  </g>
+</svg>
